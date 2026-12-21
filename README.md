@@ -1,9 +1,3 @@
-# Ajay Mathuriya
-
-**AI/ML Experimenter** · Shriram College · Minor in AI, IIT Ropar
-
-[Open-source work](#open-source) · [Projects](#projects) · [GitHub stats, as text](images/after-dark/stats.md)
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="images/after-dark/after-dark-still.png">
   <img src="images/after-dark/after-dark.gif" alt="Four seamless moonlit ASCII scenes: a blossom tree for the intro, a pond for open-source work, a grassy slope for projects, and a flower meadow for GitHub stats. The links and stats text below mirror the artwork." width="100%">
