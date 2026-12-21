@@ -14,7 +14,7 @@
 
 I build practical projects across machine learning, data, and developer tooling. I’m exploring AI tooling, automation, and cloud workflows, and I like learning in public. Away from code, I read Kafka and Dostoevsky.
 
-[LinkedIn](https://www.linkedin.com/in/hot-ajaymathuriya) · [Instagram](https://www.instagram.com/simplemancomplexmind)
+[LinkedIn](https://www.linkedin.com/in/hot-ajaymathuriya) · [Instagram](https://www.instagram.com/simplemancomplexmind) · [Email](mailto:ajaymathuriya@protonmail.com)
 
 </details>
 
