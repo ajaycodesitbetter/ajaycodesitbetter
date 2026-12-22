@@ -1,11 +1,11 @@
 # GitHub activity snapshot
 
-Snapshot generated on **2026-12-21 UTC**. GitHub data can lag.
+Snapshot generated on **2026-12-22 UTC**. GitHub data can lag.
 
 | Metric | Count | Window |
 | --- | ---: | --- |
-| Commits | 236 | Past year |
-| Pull requests | 32 | Past year |
+| Commits | 240 | Past year |
+| Pull requests | 34 | Past year |
 | Repositories contributed to | 5 | Past year |
 | Public merged PRs in repositories owned by others | 14 | All time |
 
