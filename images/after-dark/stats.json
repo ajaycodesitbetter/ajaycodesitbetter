@@ -1,9 +1,9 @@
 {
   "counts": {
     "commits": 241,
-    "pull_requests": 35,
-    "repositories_contributed_to": 5,
+    "pull_requests": 36,
+    "repositories_contributed_to": 6,
     "merged_external_public": 14
   },
-  "snapshot_utc": "2026-12-23"
+  "snapshot_utc": "2026-12-25"
 }
